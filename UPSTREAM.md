@@ -222,3 +222,16 @@ to actual infinite-path reward integrals and prove bounded-candidate verificatio
 for arbitrary history dependence. A broader Markov-reward API review, general
 transition kernels and an appropriate namespace should precede any upstream
 proposal. This is a reuse candidate, not a novelty claim or submission.
+
+## Pooling actions under two successive maximizations
+
+[Preferred.of_pool](InformationDesign/01_BayesianPersuasion/BayesianPersuasion/Pooling.lean)
+shows that an action maximizing two successive criteria at each belief still does so
+after averaging. Equality in the first comparison forces equality at every positive
+weight. The second comparison then follows by summing the constituent inequalities.
+
+The search at Mathlib `5ed2965256430c3649e86755f9576b54eca72435` covered ordered finite
+sums, extrema and convex combinations. The proof uses `Finset.sum_le_sum` and
+`Finset.sum_eq_sum_iff_of_le`. Before proposing a general lemma, remove the belief
+and expected-utility parameters, compare with maximization in the lexicographic
+product order and check for overlap with existing ordered-module results.

@@ -1,0 +1,25 @@
+{
+  "library": "BayesianPersuasion",
+  "modules": [
+    "BayesianPersuasion/Basic.lean",
+    "BayesianPersuasion/Signals.lean",
+    "BayesianPersuasion/Pooling.lean",
+    "BayesianPersuasion/Persuasion.lean",
+    "BayesianPersuasion/Concavification.lean",
+    "BayesianPersuasion/Topology.lean",
+    "BayesianPersuasion/Attainment.lean",
+    "BayesianPersuasion/Prosecutor.lean"
+  ],
+  "theorem_counts": {
+    "BayesianPersuasion/Basic.lean": 9,
+    "BayesianPersuasion/Signals.lean": 17,
+    "BayesianPersuasion/Pooling.lean": 4,
+    "BayesianPersuasion/Persuasion.lean": 5,
+    "BayesianPersuasion/Concavification.lean": 11,
+    "BayesianPersuasion/Topology.lean": 7,
+    "BayesianPersuasion/Attainment.lean": 14,
+    "BayesianPersuasion/Prosecutor.lean": 21
+  },
+  "scope": "Finite states, actions, signals and posterior support. Proposition 1, Corollaries 1 and 2, attainment, and the prosecutor–judge example. See docs/source-map.md.",
+  "source": "Kamenica, E. & Gentzkow, M. (2011), \"Bayesian Persuasion\", American Economic Review 101(6): 2590–2615, DOI 10.1257/aer.101.6.2590 (published AER Version of Record verified pp. 2595–2597)."
+}

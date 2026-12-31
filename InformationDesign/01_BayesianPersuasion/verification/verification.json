@@ -1,0 +1,1436 @@
+{
+  "checked_at_utc": "2026-12-31T20:04:05.026788+00:00",
+  "theorems": 88,
+  "module_theorems": {
+    "BayesianPersuasion/Basic.lean": 9,
+    "BayesianPersuasion/Signals.lean": 17,
+    "BayesianPersuasion/Pooling.lean": 4,
+    "BayesianPersuasion/Persuasion.lean": 5,
+    "BayesianPersuasion/Concavification.lean": 11,
+    "BayesianPersuasion/Topology.lean": 7,
+    "BayesianPersuasion/Attainment.lean": 14,
+    "BayesianPersuasion/Prosecutor.lean": 21
+  },
+  "audited_declarations": 139,
+  "declarations": [
+    {
+      "name": "BayesianPersuasion.Belief",
+      "kind": "structure",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Belief.mk",
+      "kind": "constructor",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Belief.prob",
+      "kind": "projection",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Belief.nonneg",
+      "kind": "projection",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Belief.sum_one",
+      "kind": "projection",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Belief.ext",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Belief.nonempty",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Belief.FullSupport",
+      "kind": "def",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.expected",
+      "kind": "def",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.BestResponse",
+      "kind": "def",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Preferred",
+      "kind": "def",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Distribution",
+      "kind": "structure",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Distribution.mk",
+      "kind": "constructor",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Distribution.weight",
+      "kind": "projection",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Distribution.nonneg",
+      "kind": "projection",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Distribution.sum_one",
+      "kind": "projection",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Distribution.posterior",
+      "kind": "projection",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Distribution.Plausible",
+      "kind": "def",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.bestResponse_nonempty",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.exists_preferred",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.choice",
+      "kind": "def",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.choice_preferred",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.indirect",
+      "kind": "def",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Preferred.indirect_eq",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Distribution.value",
+      "kind": "def",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.feasible",
+      "kind": "def",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.indirect_mem_feasible",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.feasible_bddAbove",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.V",
+      "kind": "def",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Distribution.value_le_V",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Basic.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Signal",
+      "kind": "structure",
+      "module": "BayesianPersuasion/Signals.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Signal.mk",
+      "kind": "constructor",
+      "module": "BayesianPersuasion/Signals.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Signal.\u03c0",
+      "kind": "projection",
+      "module": "BayesianPersuasion/Signals.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Signal.nonneg",
+      "kind": "projection",
+      "module": "BayesianPersuasion/Signals.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Signal.sum_one",
+      "kind": "projection",
+      "module": "BayesianPersuasion/Signals.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Signal.mass",
+      "kind": "def",
+      "module": "BayesianPersuasion/Signals.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Signal.mass_nonneg",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Signals.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Signal.sum_mass",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Signals.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Signal.exists_realization",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Signals.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Signal.posterior",
+      "kind": "def",
+      "module": "BayesianPersuasion/Signals.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Signal.posterior_prob",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Signals.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Signal.mass_mul_posterior",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Signals.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Signal.induced",
+      "kind": "def",
+      "module": "BayesianPersuasion/Signals.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Signal.induced_plausible",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Signals.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Signal.value",
+      "kind": "def",
+      "module": "BayesianPersuasion/Signals.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Signal.value_eq_sum",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Signals.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Signal.induced_value",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Signals.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Signal.value_mem_feasible",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Signals.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Signal.value_le_V",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Signals.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Signal.Straightforward",
+      "kind": "def",
+      "module": "BayesianPersuasion/Signals.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Distribution.mass_of_joint",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Signals.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Distribution.posterior_of_joint",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Signals.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Distribution.value_of_joint",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Signals.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Distribution.split",
+      "kind": "def",
+      "module": "BayesianPersuasion/Signals.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Distribution.split_joint",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Signals.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Distribution.split_mass",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Signals.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Distribution.split_posterior",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Signals.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Distribution.split_value",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Signals.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Preferred.of_pool",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Pooling.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Signal.pool",
+      "kind": "def",
+      "module": "BayesianPersuasion/Pooling.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Signal.pool_mass_mul_expected",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Pooling.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Signal.pool_straightforward",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Pooling.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Signal.pool_value",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Pooling.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Achievable",
+      "kind": "def",
+      "module": "BayesianPersuasion/Persuasion.lean"
+    },
+    {
+      "name": "BayesianPersuasion.DirectlyAchievable",
+      "kind": "def",
+      "module": "BayesianPersuasion/Persuasion.lean"
+    },
+    {
+      "name": "BayesianPersuasion.achievable_iff_feasible",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Persuasion.lean"
+    },
+    {
+      "name": "BayesianPersuasion.achievable_iff_directlyAchievable",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Persuasion.lean"
+    },
+    {
+      "name": "BayesianPersuasion.proposition_1",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Persuasion.lean"
+    },
+    {
+      "name": "BayesianPersuasion.StrictlyBenefits",
+      "kind": "def",
+      "module": "BayesianPersuasion/Persuasion.lean"
+    },
+    {
+      "name": "BayesianPersuasion.corollary_1",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Persuasion.lean"
+    },
+    {
+      "name": "BayesianPersuasion.strictlyBenefits_iff_lt_V",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Persuasion.lean"
+    },
+    {
+      "name": "BayesianPersuasion.sum_weighted_pairs_iff",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Concavification.lean"
+    },
+    {
+      "name": "BayesianPersuasion.ConcaveOnBeliefs",
+      "kind": "def",
+      "module": "BayesianPersuasion/Concavification.lean"
+    },
+    {
+      "name": "BayesianPersuasion.concaveOnBeliefs_iff",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Concavification.lean"
+    },
+    {
+      "name": "BayesianPersuasion.mem_feasible_iff",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Concavification.lean"
+    },
+    {
+      "name": "BayesianPersuasion.feasible_eq_convexHull_slice",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Concavification.lean"
+    },
+    {
+      "name": "BayesianPersuasion.V_eq_sSup_convexHull",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Concavification.lean"
+    },
+    {
+      "name": "BayesianPersuasion.indirect_le_V",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Concavification.lean"
+    },
+    {
+      "name": "BayesianPersuasion.weighted_sum_mem_feasible",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Concavification.lean"
+    },
+    {
+      "name": "BayesianPersuasion.V_concave",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Concavification.lean"
+    },
+    {
+      "name": "BayesianPersuasion.V_le_of_concave",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Concavification.lean"
+    },
+    {
+      "name": "BayesianPersuasion.V_eq_sInf",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Concavification.lean"
+    },
+    {
+      "name": "BayesianPersuasion.V_eq_of_concave",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Concavification.lean"
+    },
+    {
+      "name": "BayesianPersuasion.simplex",
+      "kind": "def",
+      "module": "BayesianPersuasion/Topology.lean"
+    },
+    {
+      "name": "BayesianPersuasion.isCompact_simplex",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Topology.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Belief.topology",
+      "kind": "abbrev",
+      "module": "BayesianPersuasion/Topology.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Belief.range_prob",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Topology.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Belief.compactSpace",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Topology.lean"
+    },
+    {
+      "name": "BayesianPersuasion.continuous_expected",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Topology.lean"
+    },
+    {
+      "name": "BayesianPersuasion.isClosed_bestResponse",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Topology.lean"
+    },
+    {
+      "name": "BayesianPersuasion.isClosed_indirect_ge",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Topology.lean"
+    },
+    {
+      "name": "BayesianPersuasion.upperSemicontinuous_indirect",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Topology.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Distribution.exists_signal_of_plausible",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Attainment.lean"
+    },
+    {
+      "name": "BayesianPersuasion.contribution",
+      "kind": "def",
+      "module": "BayesianPersuasion/Attainment.lean"
+    },
+    {
+      "name": "BayesianPersuasion.continuous_contribution",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Attainment.lean"
+    },
+    {
+      "name": "BayesianPersuasion.recommendedPayoff",
+      "kind": "def",
+      "module": "BayesianPersuasion/Attainment.lean"
+    },
+    {
+      "name": "BayesianPersuasion.obedientKernels",
+      "kind": "def",
+      "module": "BayesianPersuasion/Attainment.lean"
+    },
+    {
+      "name": "BayesianPersuasion.isCompact_obedientKernels",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Attainment.lean"
+    },
+    {
+      "name": "BayesianPersuasion.continuous_recommendedPayoff",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Attainment.lean"
+    },
+    {
+      "name": "BayesianPersuasion.contribution_eq",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Attainment.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Signal.Straightforward.exact_payoff",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Attainment.lean"
+    },
+    {
+      "name": "BayesianPersuasion.recommendedPayoff_le_value",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Attainment.lean"
+    },
+    {
+      "name": "BayesianPersuasion.exists_kernel_of_feasible",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Attainment.lean"
+    },
+    {
+      "name": "BayesianPersuasion.exists_optimal_signal",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Attainment.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Signal.IsOptimal",
+      "kind": "def",
+      "module": "BayesianPersuasion/Attainment.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Signal.isOptimal_iff",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Attainment.lean"
+    },
+    {
+      "name": "BayesianPersuasion.exists_optimal_distribution",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Attainment.lean"
+    },
+    {
+      "name": "BayesianPersuasion.isGreatest_feasible",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Attainment.lean"
+    },
+    {
+      "name": "BayesianPersuasion.V_mem_convexHull",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Attainment.lean"
+    },
+    {
+      "name": "BayesianPersuasion.corollary_2",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Attainment.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Prosecutor.u",
+      "kind": "def",
+      "module": "BayesianPersuasion/Prosecutor.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Prosecutor.v",
+      "kind": "def",
+      "module": "BayesianPersuasion/Prosecutor.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Prosecutor.expected_u",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Prosecutor.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Prosecutor.expected_v",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Prosecutor.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Prosecutor.preferred_convict",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Prosecutor.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Prosecutor.preferred_acquit",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Prosecutor.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Prosecutor.indirect_eq",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Prosecutor.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Prosecutor.posterior",
+      "kind": "def",
+      "module": "BayesianPersuasion/Prosecutor.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Prosecutor.binarySplit",
+      "kind": "def",
+      "module": "BayesianPersuasion/Prosecutor.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Prosecutor.binarySplit_plausible",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Prosecutor.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Prosecutor.binarySplit_value",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Prosecutor.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Prosecutor.g",
+      "kind": "def",
+      "module": "BayesianPersuasion/Prosecutor.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Prosecutor.g_concave",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Prosecutor.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Prosecutor.indirect_le_g",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Prosecutor.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Prosecutor.V_eq",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Prosecutor.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Prosecutor.prior",
+      "kind": "def",
+      "module": "BayesianPersuasion/Prosecutor.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Prosecutor.prior_fullSupport",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Prosecutor.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Prosecutor.indirect_prior",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Prosecutor.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Prosecutor.\u03c4",
+      "kind": "def",
+      "module": "BayesianPersuasion/Prosecutor.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Prosecutor.split_data",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Prosecutor.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Prosecutor.plausible",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Prosecutor.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Prosecutor.split_value",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Prosecutor.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Prosecutor.signal",
+      "kind": "def",
+      "module": "BayesianPersuasion/Prosecutor.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Prosecutor.equation_1",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Prosecutor.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Prosecutor.signal_posterior",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Prosecutor.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Prosecutor.signal_straightforward",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Prosecutor.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Prosecutor.signal_value",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Prosecutor.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Prosecutor.V_prior",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Prosecutor.lean"
+    },
+    {
+      "name": "BayesianPersuasion.Prosecutor.optimal_gain",
+      "kind": "theorem",
+      "module": "BayesianPersuasion/Prosecutor.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "BayesianPersuasion.Belief": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Belief.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Belief.prob": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Belief.nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Belief.sum_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Belief.ext": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Belief.nonempty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Belief.FullSupport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.expected": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.BestResponse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Preferred": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Distribution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Distribution.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Distribution.weight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Distribution.nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Distribution.sum_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Distribution.posterior": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Distribution.Plausible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.bestResponse_nonempty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.exists_preferred": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.choice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.choice_preferred": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.indirect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Preferred.indirect_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Distribution.value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.feasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.indirect_mem_feasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.feasible_bddAbove": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.V": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Distribution.value_le_V": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Signal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Signal.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Signal.\u03c0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Signal.nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Signal.sum_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Signal.mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Signal.mass_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Signal.sum_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Signal.exists_realization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Signal.posterior": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Signal.posterior_prob": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Signal.mass_mul_posterior": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Signal.induced": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Signal.induced_plausible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Signal.value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Signal.value_eq_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Signal.induced_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Signal.value_mem_feasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Signal.value_le_V": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Signal.Straightforward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Distribution.mass_of_joint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Distribution.posterior_of_joint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Distribution.value_of_joint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Distribution.split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Distribution.split_joint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Distribution.split_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Distribution.split_posterior": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Distribution.split_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Preferred.of_pool": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Signal.pool": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Signal.pool_mass_mul_expected": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Signal.pool_straightforward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Signal.pool_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Achievable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.DirectlyAchievable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.achievable_iff_feasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.achievable_iff_directlyAchievable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.proposition_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.StrictlyBenefits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.corollary_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.strictlyBenefits_iff_lt_V": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.sum_weighted_pairs_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.ConcaveOnBeliefs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.concaveOnBeliefs_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.mem_feasible_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.feasible_eq_convexHull_slice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.V_eq_sSup_convexHull": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.indirect_le_V": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.weighted_sum_mem_feasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.V_concave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.V_le_of_concave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.V_eq_sInf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.V_eq_of_concave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.simplex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.isCompact_simplex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Belief.topology": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Belief.range_prob": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Belief.compactSpace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.continuous_expected": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.isClosed_bestResponse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.isClosed_indirect_ge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.upperSemicontinuous_indirect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Distribution.exists_signal_of_plausible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.contribution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.continuous_contribution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.recommendedPayoff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.obedientKernels": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.isCompact_obedientKernels": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.continuous_recommendedPayoff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.contribution_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Signal.Straightforward.exact_payoff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.recommendedPayoff_le_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.exists_kernel_of_feasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.exists_optimal_signal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Signal.IsOptimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Signal.isOptimal_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.exists_optimal_distribution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.isGreatest_feasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.V_mem_convexHull": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.corollary_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Prosecutor.u": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Prosecutor.v": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Prosecutor.expected_u": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Prosecutor.expected_v": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Prosecutor.preferred_convict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Prosecutor.preferred_acquit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Prosecutor.indirect_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Prosecutor.posterior": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Prosecutor.binarySplit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Prosecutor.binarySplit_plausible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Prosecutor.binarySplit_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Prosecutor.g": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Prosecutor.g_concave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Prosecutor.indirect_le_g": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Prosecutor.V_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Prosecutor.prior": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Prosecutor.prior_fullSupport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Prosecutor.indirect_prior": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Prosecutor.\u03c4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Prosecutor.split_data": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Prosecutor.plausible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Prosecutor.split_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Prosecutor.signal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Prosecutor.equation_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Prosecutor.signal_posterior": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Prosecutor.signal_straightforward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Prosecutor.signal_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Prosecutor.V_prior": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BayesianPersuasion.Prosecutor.optimal_gain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "BayesianPersuasion/Basic.lean": "02889c2c6dcbc19eec6b16d4282fc726b7a3cda380e1b0c4f3754f86b4916fd3",
+    "BayesianPersuasion/Signals.lean": "20ba7b48340740f82784659aea6a4d5b4f6950c2443412f53c9b658a8dc3f638",
+    "BayesianPersuasion/Pooling.lean": "054a9a30bd16f78dcc99f455e86b5ee1734424a7679e0bd9d8f31f1475017c74",
+    "BayesianPersuasion/Persuasion.lean": "16fb28489a0af2854faa90d52ceeca260efe1c032e9b6db0826dd68c614ccd0d",
+    "BayesianPersuasion/Concavification.lean": "bd0df1124917b8d4573331d00c1c500c721fd910c1e538a2bf6b16d479bd48f4",
+    "BayesianPersuasion/Topology.lean": "c7cb6f40b314e06f49931474d71edd504417460abdacd75700b965afa30c7b7b",
+    "BayesianPersuasion/Attainment.lean": "fc87c829de925dba23aed4549476214aba30bb8cd21732eab8973d70803b0f66",
+    "BayesianPersuasion/Prosecutor.lean": "f77848ac920c0a456e45c0e9aa2582bd0a4e7a597c8abb96c040d8a84b962114",
+    "BayesianPersuasion.lean": "1e164248f4c6cbdfbff76b822ad0861ced79b8e7fe13cbec5ef2e70b91a2b0c1",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "840e75ee3a620f4837fb3beb71400b2de5f8e47a83668a444c625b31aa5d782e",
+    "lake-manifest.json": "a32aa19a47494ee8484a4845cad69820e067a073f1688ae0d46c9513166687ac",
+    "proof-manifest.json": "6cd600ada8cae3e33d0df2fce8dcf3e92dc66a98a7072050fb08d1b07aa76cee",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "d3dbd4a93d4672626f8a1753791ba4016493ffc255008145e296d0f253ff8ccd",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Finite states, actions, signals and posterior support. Proposition 1, Corollaries 1 and 2, attainment, and the prosecutor\u2013judge example. See docs/source-map.md.",
+  "source": "Kamenica, E. & Gentzkow, M. (2011), \"Bayesian Persuasion\", American Economic Review 101(6): 2590\u20132615, DOI 10.1257/aer.101.6.2590 (published AER Version of Record verified pp. 2595\u20132597)."
+}
