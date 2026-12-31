@@ -23,7 +23,7 @@ for the finite scope and null events.
 | Proposition 1(i) → (iii), p. 2595 | The induced distribution averages to the prior and preserves value | `Signal.induced_plausible`, `Signal.value_mem_feasible` |
 | Proposition 1(iii) → (i), pp. 2595–2596 | The explicit split recovers joint probabilities, weights, supported posteriors and payoff | `Distribution.split`, `split_joint`, `split_mass`, `split_posterior`, `split_value` in `Distribution` |
 | Proposition 1(i) → (ii), pp. 2595, 2610 | Group messages by selected action. A pooled Receiver tie implies a tie on each positive-weight constituent | `Preferred.of_pool`, `Signal.pool`, `Signal.pool_mass_mul_expected`, `Signal.pool_straightforward`, `Signal.pool_value` |
-| Proposition 1, pp. 2595–2596 | **Proved** for every target value, in all three formulations | `Achievable`, `DirectlyAchievable`, `achievable_iff_feasible`, `proposition_1` |
+| Proposition 1, pp. 2595–2596 | **Proved** for every target value across all three formulations, with (ii) formalised as `Preferred`-obedience (each positive-mass recommendation is a Sender-preferred Receiver best response; Sender payoff equivalence holds, though under ties two recommendations can satisfy `Preferred`-obedience without a single belief-only selector following both—see `docs/corrections.md`) | `Achievable`, `DirectlyAchievable`, `achievable_iff_feasible`, `proposition_1` |
 | Corollary 1, p. 2596 | **Proved** for strict improvements and the constrained maximum | `StrictlyBenefits`, `corollary_1`, `isGreatest_feasible` |
 
 ## Concavification and existence

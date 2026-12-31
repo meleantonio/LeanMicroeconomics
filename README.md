@@ -375,7 +375,8 @@ Implemented Gilboa projects: 01, 02, 03, 04, 05, 06, 07, 08, 09.
 The first project covers Kamenica, E. & Gentzkow, M. (2011), "Bayesian Persuasion",
 *American Economic Review* 101(6): 2590–2615, DOI
 [`10.1257/aer.101.6.2590`](https://doi.org/10.1257/aer.101.6.2590)
-(published AER Version of Record verified pp. 2595–2597). For finite states and actions,
+(published AER Version of Record verified pp. 2595–2597). For finite states, actions, and
+finite posterior supports (excluding Appendix A's arbitrary-distribution reduction),
 it proves Proposition 1 and Corollaries 1 and 2, including attainment by a straightforward
 signal. The prosecutor–judge example gives an exact optimal payoff of 3/5.
 

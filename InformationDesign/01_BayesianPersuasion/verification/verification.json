@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-31T19:50:52.338536+00:00",
+  "checked_at_utc": "2026-12-31T20:04:05.026788+00:00",
   "theorems": 88,
   "module_theorems": {
     "BayesianPersuasion/Basic.lean": 9,
@@ -1424,7 +1424,7 @@
     "BayesianPersuasion.lean": "1e164248f4c6cbdfbff76b822ad0861ced79b8e7fe13cbec5ef2e70b91a2b0c1",
     "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
     "lakefile.toml": "840e75ee3a620f4837fb3beb71400b2de5f8e47a83668a444c625b31aa5d782e",
-    "lake-manifest.json": "36750276dda73ced74cac075190123d02919ee4611dca4121d8d706619835c47",
+    "lake-manifest.json": "a32aa19a47494ee8484a4845cad69820e067a073f1688ae0d46c9513166687ac",
     "proof-manifest.json": "6cd600ada8cae3e33d0df2fce8dcf3e92dc66a98a7072050fb08d1b07aa76cee",
     "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
     "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
