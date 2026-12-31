@@ -156,6 +156,7 @@ jobs:
           - DecisionTheory/08_StatesEvidence
           - DecisionTheory/09_Exchangeability
           - DecisionTheory/04_Savage
+          - InformationDesign/01_BayesianPersuasion
     defaults:
       run:
         working-directory: ${{ matrix.project }}

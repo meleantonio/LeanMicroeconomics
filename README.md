@@ -1,12 +1,12 @@
 # Microeconomic Theory in Lean
 
-Lean 4 formalizations of textbooks in microeconomic theory, checked against Mathlib: consumer and
-producer theory, general equilibrium, game theory, industrial organization, auctions, contracts,
-mechanism design, revealed preference and decision theory. It began with Kreps, *Microeconomic
-Foundations I*, and now covers these books. Each section below lists the projects, what is proved
-and what remains open.
+Lean 4 formalizations of textbooks and papers in microeconomic theory, checked against Mathlib.
+Topics include consumer and producer theory, general equilibrium, game theory, industrial
+organization, auctions, contracts, mechanism design, revealed preference, decision theory and
+information design. The library began with Kreps, *Microeconomic Foundations I*. Each section
+below lists the projects, what is proved and what remains open.
 
-| Book | Folder |
+| Source | Folder |
 | --- | --- |
 | [Kreps, *Microeconomic Foundations I*](#kreps-microeconomic-foundations-i) | `Volume1/` |
 | [Mas-Colell, Whinston and Green (MWG), *Microeconomic Theory*](#mas-colell-whinston-and-green-microeconomic-theory) | `MicroeconomicTheory/` |
@@ -19,6 +19,7 @@ and what remains open.
 | [Börgers, *An Introduction to the Theory of Mechanism Design*](#börgers-an-introduction-to-the-theory-of-mechanism-design) | `MechanismDesign/` |
 | [Strzalecki, *Stochastic Choice Theory*](#strzalecki-stochastic-choice-theory) | `StochasticChoiceTheory/` |
 | [Gilboa, *Theory of Decision under Uncertainty*](#gilboa-theory-of-decision-under-uncertainty) | `DecisionTheory/` |
+| [Information Design](#information-design) | `InformationDesign/` |
 
 ## Kreps, *Microeconomic Foundations I*
 
@@ -368,6 +369,19 @@ Lake library `Gilboa<Project>` and namespace `Gilboa.<Project>`.
 | [DecisionTheory/09_Exchangeability](DecisionTheory/09_Exchangeability/README.md) | Section 6.3.3: exchangeability and the law of large numbers | 101 theorems / 119 declarations; fresh audit passed | [Project overview](DecisionTheory/09_Exchangeability/README.md) |
 
 Implemented Gilboa projects: 01, 02, 03, 04, 05, 06, 07, 08, 09.
+
+## Information Design
+
+The first project covers Kamenica, E. & Gentzkow, M. (2011), "Bayesian Persuasion",
+*American Economic Review* 101(6): 2590–2615, DOI
+[`10.1257/aer.101.6.2590`](https://doi.org/10.1257/aer.101.6.2590)
+(published AER Version of Record verified pp. 2595–2597). For finite states and actions,
+it proves Proposition 1 and Corollaries 1 and 2, including attainment by a straightforward
+signal. The prosecutor–judge example gives an exact optimal payoff of 3/5.
+
+| Project | Source | Checked results | Start here |
+| --- | --- | --- | --- |
+| [InformationDesign/01_BayesianPersuasion](InformationDesign/01_BayesianPersuasion/README.md) | Kamenica and Gentzkow (2011), pp. 2595–2597 | 88 theorems / 139 declarations, fresh audit passed | [Project overview](InformationDesign/01_BayesianPersuasion/README.md) |
 
 ## Build and verify
 
